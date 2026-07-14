@@ -1,5 +1,7 @@
-# ⏱ EasyCD - Universal Item Cooldown System
-**EasyCD** is a lightweight and flexible plugin that allows server owners to set up cooldown systems for virtually any item on any in-game action - without writing a single line of code. Everything is managed through a simple, human-readable configuration file.
+<img width="400" height="400" alt="EasyCDlogo" src="https://github.com/user-attachments/assets/8130591b-6982-405d-a7f9-160e4e2bdd5d" />
+
+# ⏱ EasyCooldown - Universal Item Cooldown System
+**EasyCooldown** is a lightweight and flexible plugin that allows server owners to set up cooldown systems for virtually any item on any in-game action - without writing a single line of code. Everything is managed through a simple, human-readable configuration file.
 
 Perfect for PvP servers, SkyWars, Survival, Prison, and any other gamemode where item usage balance matters.
 ## 📬 Contact
