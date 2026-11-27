@@ -13,7 +13,7 @@ Reach me on **Discord**: fanfaiks
 I'm open to any feedback, ideas and bug reports. I'll try to get back to you as soon as possible.
 
 ## 🔥 Features
-21 supported action types to bind cooldowns to:
+22 supported action types to bind cooldowns to:
 
 
 ```
@@ -35,6 +35,7 @@ I'm open to any feedback, ideas and bug reports. I'll try to get back to you as 
     Interacting with an entity
     Teleporting
     Throwing items
+    Using spear with Lunge
 ```
 
 
